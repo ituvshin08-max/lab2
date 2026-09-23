@@ -1,3 +1,4 @@
+#include "stdio.h"
 #include "sort.h"
 
 int A[1000];
